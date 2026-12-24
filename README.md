@@ -14,7 +14,7 @@ Mostly Rust, Kotlin, C, and Python.
 
 **Desktop**
 
-* **[Revry](https://github.com/spizganed/Revry)** — Native Rust game and desktop clip recorder with NVENC hardware encoding, per-app multi-track audio separation, and `rclone` cloud sync. *(First release coming soon.)*
+* **[Nyxov](https://github.com/spizganed/nyxov)** — Light instant replay recorder in Rust for Linux and Windows 11: saves the last seconds of a game with one key, puts every app on its own audio track, and has a built-in editor. Tested on an RTX 2060; AMD and Intel testers welcome.
 
 **Other**
 
